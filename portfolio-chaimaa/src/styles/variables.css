@@ -1,0 +1,25 @@
+:root {
+  /* Colors */
+  --primary-color: #2D3748; /* Dark elegant gray/blue */
+  --accent-color: #D69E2E; /* Gold/Mustard accent for "Luxe" feel */
+  --text-color: #1A202C;
+  --text-light: #718096;
+  --bg-color: #ffffff;
+  --bg-secondary: #F7FAFC;
+  --border-color: #E2E8F0;
+
+  /* Fonts */
+  --font-family-body: 'Inter', sans-serif;
+  --font-family-heading: 'Playfair Display', serif; /* For that premium look */
+
+  /* Spacing */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 2rem;
+  --spacing-lg: 4rem;
+  --spacing-xl: 8rem;
+
+  /* Layout */
+  --container-width: 1200px;
+  --header-height: 80px;
+}
